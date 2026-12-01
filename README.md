@@ -41,7 +41,7 @@ I'm a Computer Science student at Lagos State University, who is currently build
 
 ## Featured Work
 
-### AMS
+### LearnWise
 - 🌐 Live Demo: https://learnwisea3.vercel.app
 
 ### AMS
