@@ -42,6 +42,9 @@ I'm a Computer Science student at Lagos State University, who is currently build
 ## Featured Work
 
 ### AMS
+- 🌐 Live Demo: https://learnwisea3.vercel.app
+
+### AMS
 - 🌐 Live Demo: https://amingel-model-school.vercel.app
 
 ### Naija Meal Planner
